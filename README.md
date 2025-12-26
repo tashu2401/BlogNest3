@@ -1,7 +1,3 @@
-**Admin Login:**
-- **Email:** kanikapunia119@gmail.com
-- **Password:** kanika1106
-
 # Quickblog
 
 Quickblog is a full-stack blogging platform built with the MERN stack (MongoDB, Express.js, React.js, Node.js). It provides a simple and intuitive interface for creating, managing, and reading blog posts. The application also includes an admin panel for managing blogs and comments, and a feature to generate blog content using a generative AI model.
